@@ -1,3 +1,17 @@
+npx create-next-app@latest electron-next
+cd electron-next
+
+npm install electron --save-dev
+
+Choose:
+- TypeScript: No
+- App Router: No
+- Pages Router: Yes
+- ESLint: Yes
+
+npm install --save-dev concurrently wait-on
+npm run desktop
+
 electron-next/
 │
 ├── electron/
@@ -12,3 +26,10 @@ electron-next/
 │
 ├── package.json
 └── next.config.js
+
+
+pages/
+└── users/
+    └── [userId]/
+        └── wishlist/
+            └── [wishlistId].js
