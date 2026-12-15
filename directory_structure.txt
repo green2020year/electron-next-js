@@ -1,0 +1,14 @@
+electron-next/
+│
+├── electron/
+│   └── main.js
+│
+├── pages/
+│   ├── _app.js
+│   └── index.js
+│
+├── styles/
+│   └── globals.css
+│
+├── package.json
+└── next.config.js
